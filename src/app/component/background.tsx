@@ -16,7 +16,7 @@ export default function background() {
     `${Math.random() * 40 + 40}vh`, // Middle point 1
     `${Math.random() * 40 + 10}vh`, // Middle point 2
     `${Math.random() * 40 + 40}vh`, // Middle point 3
-    `${Math.random() * 40 + 10}vh`, // End point
+    `${Math.random() * 35 + 10}vh`, // End point
   ];
   return (
     
